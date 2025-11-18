@@ -1,0 +1,1 @@
+python -m cafe_management_system.main --config config.yml
